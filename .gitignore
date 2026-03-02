@@ -1,0 +1,63 @@
+################################################################################
+# Vivado generated output
+#
+# Everything Vivado writes is reproducible from the sources in rtl/,
+# constraints/, sim/ and scripts/, so none of it belongs in version control.
+# Rebuild with:  vivado -mode batch -source scripts/create_project.tcl
+################################################################################
+
+# Generated project directory -- the folder itself is kept so the expected
+# Vivado layout is visible in a fresh clone, but nothing inside it is tracked.
+project_files/*
+!project_files/README.md
+
+# Generated reports
+reports/
+
+# Vivado logs and journals
+*.jou
+*.log
+*.str
+vivado_*.backup.jou
+vivado_*.backup.log
+vivado_pid*.zip
+vivado_pid*.str
+hs_err_pid*.log
+
+# Runs, checkpoints, bitstreams
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.gen/
+*.srcs/
+*.dcp
+*.bit
+*.bin
+*.ltx
+*.mcs
+*.prm
+
+# Simulation output
+*.vcd
+*.wdb
+*.wcfg
+xsim.dir/
+webtalk*.jou
+webtalk*.log
+.Xil/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor and OS noise
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+desktop.ini
+.DS_Store
