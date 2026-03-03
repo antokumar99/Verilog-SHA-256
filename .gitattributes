@@ -1,0 +1,32 @@
+# Normalise line endings so the RTL is byte-identical on Windows and Linux.
+# Vivado and xsim are both content-sensitive in error messages and line
+# numbers, and a CRLF/LF flip-flop makes diffs unreadable.
+
+* text=auto eol=lf
+
+# Verilog and constraints
+*.v     text eol=lf
+*.sv    text eol=lf
+*.xdc   text eol=lf
+*.tcl   text eol=lf
+
+# Docs and config
+*.md    text eol=lf
+*.py    text eol=lf
+*.yml   text eol=lf
+
+# Windows batch files must keep CRLF or cmd.exe mis-parses them.
+*.bat   text eol=crlf
+
+# Never touch binaries.
+*.bit   binary
+*.bin   binary
+*.dcp   binary
+*.pdf   binary
+*.png   binary
+*.jpg   binary
+*.vcd   binary
+
+# Keep generated Vivado output out of language statistics on GitHub.
+project_files/** linguist-generated=true
+reports/**       linguist-generated=true
